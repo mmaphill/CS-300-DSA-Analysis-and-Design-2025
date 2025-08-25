@@ -1,1 +1,7 @@
 # CS-300-DSA-Analysis-and-Design-2025
+
+---
+
+The problem I was solving in this project was to design a C++ program that could read course data from a file, store it in a data structures, and allow users to interact with the data through a menu. I focused on building reliable file processing by using a two-pass system for prerequisite validation and including strong error handling. While my load functions handled errors well, I now see that adding more comprehensive format validation—such as detecting malformed lines—would make the program even more efficient. My approach was to divide the work into file processing, menu design, sorting, and course lookup. The menu implementation turned out well, with clean control structures and intuitive navigation. 
+
+My runtime analysis explained Big O values at a high level, but I would improve it by including more detailed, line-by-line examples to better highlight trade-offs. This project expanded my perspective on software design by showing the importance of balancing functionality with maintainability. I kept my code organized with consistent naming conventions, inline comments, and modular functions, making it easier to extend later. If I could revise one area, I would strengthen my comparative analysis of the data structures and make a more explicit recommendation backed by detailed performance justifications. Overall, I learned that keeping user needs at the center—through validation, error handling, and a clear interface—is critical to designing effective systems.
